@@ -1,0 +1,20 @@
+{
+  "cik": "0001226616",
+  "country": "US",
+  "entity_type": "operating",
+  "exchanges": [
+    "Nasdaq"
+  ],
+  "name": "MEDICINOVA INC",
+  "schema_version": "0.1",
+  "sector": "Health Care",
+  "sic": "2834",
+  "sic_description": "Pharmaceutical Preparations",
+  "source": {
+    "edgar_fetched_at": "2026-11-30T18:51:08+00:00"
+  },
+  "state_of_incorporation": "DE",
+  "tickers": [
+    "MNOV"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "cik": "0001957132",
+  "country": "Cayman Islands",
+  "entity_type": "operating",
+  "exchanges": [
+    "NYSE"
+  ],
+  "name": "SharkNinja, Inc.",
+  "schema_version": "0.1",
+  "sector": "Consumer Discretionary",
+  "sic": "3630",
+  "sic_description": "Household Appliances",
+  "source": {
+    "edgar_fetched_at": "2026-11-30T18:51:09+00:00"
+  },
+  "state_of_incorporation": "E9",
+  "tickers": [
+    "SN"
+  ]
+}

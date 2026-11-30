@@ -1,0 +1,20 @@
+{
+  "cik": "0002053641",
+  "country": "US",
+  "entity_type": "operating",
+  "exchanges": [
+    "Nasdaq"
+  ],
+  "name": "Elite Express Holding Inc.",
+  "schema_version": "0.1",
+  "sector": "Industrials",
+  "sic": "4210",
+  "sic_description": "Trucking & Courier Services (No Air)",
+  "source": {
+    "edgar_fetched_at": "2026-11-30T18:51:10+00:00"
+  },
+  "state_of_incorporation": "DE",
+  "tickers": [
+    "ETS"
+  ]
+}
